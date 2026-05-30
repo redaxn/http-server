@@ -74,7 +74,7 @@ class Handler(BaseHTTPRequestHandler):
 def main():
     port = int(sys.argv[1]) if len(sys.argv) > 1 else 8000
     srv = ThreadingHTTPServer(("0.0.0.0", port), Handler)
-    sys.stderr.write(f"Collector listening on http://0.0.0.0:{port}  (Ctrl+C to stop)\n")
+    sys.stderr.write(f"Server listening on http://0.0.0.0:{port}  (Ctrl+C to stop)\n")
     sys.stderr.flush()
     try:
         srv.serve_forever()
